@@ -1,0 +1,148 @@
+export const DEFAULT_WHATSAPP = '5571999999999';
+
+export const DEFAULT_PRODUCTS = [
+  {
+    id: 1,
+    name: 'Switch Gerenciável Gigabit 24 Portas',
+    category: 'Redes & Infraestrutura',
+    shortSpec: '24x RJ45 10/100/1000Mbps • VLAN • QoS • Rack 19"',
+    specs:
+      'Switch Layer 2 Gerenciável com 24 portas Gigabit Ethernet (10/100/1000Mbps), suporte a VLAN 802.1Q, Link Aggregation (LACP), QoS avançado, proteção contra surtos e chassi metálico padrão Rack 19 polegadas.',
+    price: 1189.9,
+    icon: 'fa-server',
+    image: '',
+    badge: 'Mais Vendido',
+  },
+  {
+    id: 2,
+    name: 'Cabo de Rede Cat6 Blindado (Caixa 305m)',
+    category: 'Redes & Infraestrutura',
+    shortSpec: '100% Cobre • F/UTP Blindado • Homologado Anatel',
+    specs:
+      'Caixa com 305 metros de cabo de rede par trançado Cat6 blindado (F/UTP), condutores 100% cobre sólido 23AWG, capa externa retardante a chamas CMX, ideal para ambientes com interferência eletromagnética e tráfego Gigabit/10G.',
+    price: 849.0,
+    icon: 'fa-network-wired',
+    image: '',
+    badge: '100% Cobre',
+  },
+  {
+    id: 3,
+    name: 'Patch Panel 24 Portas Cat6 Descarregado/Completo',
+    category: 'Redes & Infraestrutura',
+    shortSpec: 'Padrão 19" 1U • Guia traseiro • Identificação frontal',
+    specs:
+      'Patch Panel de 24 portas RJ45 Categoria 6, estrutura em aço carbono com pintura eletrostática anticorrosiva, padrão rack 19 polegadas (altura 1U), guia organizador de cabos traseiro incluso e compatibilidade T568A/T568B.',
+    price: 279.9,
+    icon: 'fa-sliders',
+    image: '',
+    badge: 'Infra Pro',
+  },
+  {
+    id: 4,
+    name: 'Conector RJ45 Cat6 (Pacote 100 Unidades)',
+    category: 'Redes & Infraestrutura',
+    shortSpec: 'Contatos banhados a ouro • Alta precisão de crimpagem',
+    specs:
+      'Pacote com 100 conectores macho RJ45 Categoria 6 de alta transparência e resistência mecânica, lâminas com banho de ouro de 50 micropolegadas para máxima condutividade e zero perda de pacotes.',
+    price: 89.9,
+    icon: 'fa-plug',
+    image: '',
+    badge: 'Estoque Pronto',
+  },
+  {
+    id: 5,
+    name: 'Roteador Wi-Fi 6 Dual Band AX3000',
+    category: 'Redes & Infraestrutura',
+    shortSpec: '3000Mbps • 4 Antenas Alto Ganho • Portas Gigabit',
+    specs:
+      'Roteador corporativo/residencial de alta performance com tecnologia Wi-Fi 6 (802.11ax), velocidades combinadas de até 3000Mbps (2402Mbps em 5GHz + 574Mbps em 2.4GHz), OFDMA, MU-MIMO e suporte a rede Mesh.',
+    price: 429.9,
+    icon: 'fa-wifi',
+    image: '',
+    badge: 'Wi-Fi 6',
+  },
+  {
+    id: 6,
+    name: 'SSD NVMe M.2 1TB Gen4 Alta Velocidade',
+    category: 'Hardware & Upgrades',
+    shortSpec: 'Leitura até 5000MB/s • Formato 2280 • PCIe 4.0',
+    specs:
+      'Unidade de estado sólido NVMe M.2 2280 interface PCIe Gen4 x4 com velocidades sequenciais de até 5.000 MB/s de leitura e 4.200 MB/s de escrita. Ideal para acelerar notebooks, workstations e PCs gamer.',
+    price: 519.0,
+    icon: 'fa-hard-drive',
+    image: '',
+    badge: 'Alta Velocidade',
+  },
+  {
+    id: 7,
+    name: 'Memória RAM DDR4 16GB 3200MHz',
+    category: 'Hardware & Upgrades',
+    shortSpec: 'CL16 • Dissipador de Alumínio • Alta Estabilidade',
+    specs:
+      'Módulo único de 16GB DDR4 rodando a 3200MHz (PC4-25600), latência CL16, tensão 1.35V com suporte a perfis XMP 2.0 e dissipador térmico em alumínio anodizado para operação contínua sem superaquecimento.',
+    price: 289.9,
+    icon: 'fa-memory',
+    image: '',
+    badge: 'Upgrade',
+  },
+  {
+    id: 8,
+    name: 'Fonte ATX 650W 80 Plus Bronze PFC Ativo',
+    category: 'Hardware & Upgrades',
+    shortSpec: 'Eficiência 85% • Cabos Flat • Proteção OVP/SCP',
+    specs:
+      'Fonte de alimentação real de 650W com certificação 80 Plus Bronze, PFC Ativo, ventoinha silenciosa de 120mm com controle térmico inteligente, cabos flat pretos e proteções completas contra curto-circuito e sobrecarga.',
+    price: 379.0,
+    icon: 'fa-bolt',
+    image: '',
+    badge: '80 Plus',
+  },
+  {
+    id: 9,
+    name: 'Kit Teclado e Mouse Sem Fio Profissional',
+    category: 'Periféricos & Acessórios',
+    shortSpec: 'Padrão ABNT2 • Receptor USB 2.4GHz • Pilhas Inclusas',
+    specs:
+      'Conjunto ergonômico sem fio com teclado layout brasileiro ABNT2 (com tecla Ç e teclado numérico dedicado) + mouse óptico de 1600 DPI ajustável. Conexão estável 2.4GHz com alcance de até 10 metros.',
+    price: 139.9,
+    icon: 'fa-keyboard',
+    image: '',
+    badge: 'Escritório',
+  },
+  {
+    id: 10,
+    name: 'Headset Gamer / Home Office Cancelamento de Ruído',
+    category: 'Periféricos & Acessórios',
+    shortSpec: 'Drivers 50mm • Microfone ENC • Conexão USB / P3',
+    specs:
+      'Headset circumaural leve com almofadas em espuma viscoelástica, drivers de 50mm de alta definição e microfone flexível com filtro de cancelamento de ruído ambiente para chamadas cristalinas e jogos.',
+    price: 199.9,
+    icon: 'fa-headset',
+    image: '',
+    badge: 'Conforto',
+  },
+  {
+    id: 11,
+    name: 'Webcam Full HD 1080p com Microfone Duplo',
+    category: 'Periféricos & Acessórios',
+    shortSpec: '1080p 30fps • Correção de Luz • Tampa de Privacidade',
+    specs:
+      'Câmera USB Plug & Play com sensor Full HD 1080p real, lente grande angular, ajuste automático de baixa luminosidade, microfone estéreo integrado com redução de ruído e protetor físico de lente.',
+    price: 169.0,
+    icon: 'fa-video',
+    image: '',
+    badge: 'Full HD',
+  },
+  {
+    id: 12,
+    name: 'Nobreak Senoidal 1200VA Bivolt Automático',
+    category: 'Periféricos & Acessórios',
+    shortSpec: 'Onda Senoidal Pura • 6 Tomadas • Proteção de Rede',
+    specs:
+      'Nobreak interativo de 1200VA com forma de onda senoidal pura (ideal para fontes com PFC Ativo, servidores e equipamentos sensíveis), estabilizador interno, 6 tomadas padrão NBR14136 e gerenciamento inteligente de baterias.',
+    price: 949.0,
+    icon: 'fa-battery-full',
+    image: '',
+    badge: 'Proteção Total',
+  },
+];
